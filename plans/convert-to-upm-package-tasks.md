@@ -11,15 +11,9 @@ See [convert-to-upm-package.md](convert-to-upm-package.md) for the full plan.
 - [x] [Agent] Commit
 
 ## Step 0
-- [ ] [You] Close the Unity Editor (keep it closed until commit 2 is committed)
+- [ ] [You] Close the Unity Editor (keep it closed until commit 1 is committed)
 
-## Commit 1: Remove stray Rider files
-- [ ] [Agent] `git rm -r Assets/M2MqttUnity/Examples/Scripts/.idea`
-- [ ] [Agent] Stage and show summary
-- [ ] [You] Approve commit
-- [ ] [Agent] Commit
-
-## Commit 2: Restructure into a UPM package
+## Commit 1: Restructure into a UPM package
 - [ ] [Agent] `git mv` `Assets/M2Mqtt` (+ .meta) → `Runtime/M2Mqtt`
 - [ ] [Agent] `git mv` `Assets/M2MqttUnity/Scripts` (+ .meta) → `Runtime/M2MqttUnity`
 - [ ] [Agent] `git mv` Examples `Scenes`/`Scripts` (+ .meta) → `Samples~/SampleScenes`
@@ -31,13 +25,15 @@ See [convert-to-upm-package.md](convert-to-upm-package.md) for the full plan.
 - [ ] [Agent] Update root `README.md` with an install section
 - [ ] [Agent] Add `Assets/Samples/` to `.gitignore`
 - [ ] [Agent] Document the sample editing workflow in `CONTRIBUTING.md`
+- [ ] [Agent] Add `.meta` files for the new package files
+- [ ] [Agent] Include Unity's `packages-lock.json` change
 - [ ] [Agent] Stage, check `git status` (renames, no new .meta files), show summary
 - [ ] [You] Approve commit
 - [ ] [Agent] Commit
-- [ ] [You] Verification 1: open in Unity 6.3, no compile errors, package and sample shown in Package Manager
+- [ ] [You] Verification 1: open in Unity 6.3, no compile errors (sample not imported yet), package and sample shown in Package Manager
 
-## Commit 3: Runtime assembly definition
-- [ ] [Agent] Explain why the asmdef is needed
+## Commit 2: Runtime assembly definition
+- [x] [Agent] Explain why the asmdef is needed
 - [ ] [You] Approve the approach
 - [ ] [Agent] Add `Runtime/M2MqttUnity.asmdef` (with SSL versionDefine)
 - [ ] [Agent] Stage and show summary
