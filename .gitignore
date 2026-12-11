@@ -39,3 +39,7 @@ sysinfo.txt
 
 # Rider
 *.idea
+
+# Samples imported from the local UPM package (the source of truth is Packages/*/Samples~)
+[Aa]ssets/[Ss]amples/
+[Aa]ssets/[Ss]amples.meta

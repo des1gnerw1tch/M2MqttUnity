@@ -9,9 +9,18 @@ An example scene is provided with a UI for controlling the connection to the bro
 
  ![image](https://raw.githubusercontent.com/gpvigano/M2MqttUnity/master/images/M2MqttUnity_UI.png)
 
+### Install via Package Manager (this fork)
+This fork packages M2MQTT for Unity as a Unity Package Manager (UPM) package, so it can be used in other projects. In your project, open **Window → Package Manager → + → Install package from git URL…** and enter:
+
+```
+https://github.com/des1gnerw1tch/M2MqttUnity.git?path=/Packages/com.des1gnerw1tch.m2mqttunity#v1.0.0
+```
+
+The package's source lives in [Packages/com.des1gnerw1tch.m2mqttunity](Packages/com.des1gnerw1tch.m2mqttunity). See its [README](Packages/com.des1gnerw1tch.m2mqttunity/README.md) for what's inside, the sample scenes (which require uGUI), and the project settings each consuming project needs.
+
 ### Getting started
 To try this project with Unity press the button **Clone or download** and choose [**Download ZIP**](https://github.com/gpvigano/M2MqttUnity/archive/master.zip). Save and unzip the archive to your hard disk and then you can open it with Unity.
-An example scene is provided in M2MqttUnity/Examples/Scenes/M2MqttUnity_Test, with a UI for controlling the connection to a MQTT broker and to test publishing and receiving messages.
+An example scene, M2MqttUnity_Test, is provided in the package's "Sample scenes" sample (import it from the Package Manager; see [CONTRIBUTING.md](CONTRIBUTING.md#working-on-the-sample-scenes)), with a UI for controlling the connection to a MQTT broker and to test publishing and receiving messages.
 You can find in the same folder also a scene slightly changed to test the project in VR/AR/MR (M2MqttUnity_TestXR).
 
 ### Building on different platform and devices

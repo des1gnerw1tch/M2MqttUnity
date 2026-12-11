@@ -11,30 +11,30 @@ See [convert-to-upm-package.md](convert-to-upm-package.md) for the full plan.
 - [x] [Agent] Commit
 
 ## Step 0
-- [ ] [You] Close the Unity Editor (keep it closed until commit 1 is committed)
+- [x] [You] Close the Unity Editor (keep it closed until commit 1 is committed)
 
 ## Commit 1: Restructure into a UPM package
-- [ ] [Agent] `git mv` `Assets/M2Mqtt` (+ .meta) → `Runtime/M2Mqtt`
-- [ ] [Agent] `git mv` `Assets/M2MqttUnity/Scripts` (+ .meta) → `Runtime/M2MqttUnity`
-- [ ] [Agent] `git mv` Examples `Scenes`/`Scripts` (+ .meta) → `Samples~/SampleScenes`
-- [ ] [Agent] Remove the empty `Assets/M2MqttUnity` and `Examples` folders and their .meta files
-- [ ] [Agent] Add `package.json` (with "Sample scenes" sample entry)
-- [ ] [Agent] Add `LICENSE.md` (UTF-8 copy of root LICENSE.txt)
-- [ ] [Agent] Add `CHANGELOG.md`
-- [ ] [Agent] Add package `README.md` (origin, M2Mqtt = Paho source, wrapper, install, samples tested status, per-project settings)
-- [ ] [Agent] Update root `README.md` with an install section
-- [ ] [Agent] Add `Assets/Samples/` to `.gitignore`
-- [ ] [Agent] Document the sample editing workflow in `CONTRIBUTING.md`
-- [ ] [Agent] Add `.meta` files for the new package files
-- [ ] [Agent] Include Unity's `packages-lock.json` change
-- [ ] [Agent] Stage, check `git status` (renames, no new .meta files), show summary
-- [ ] [You] Approve commit
-- [ ] [Agent] Commit
+- [x] [Agent] `git mv` `Assets/M2Mqtt` (+ .meta) → `Runtime/M2Mqtt`
+- [x] [Agent] `git mv` `Assets/M2MqttUnity/Scripts` (+ .meta) → `Runtime/M2MqttUnity`
+- [x] [Agent] `git mv` Examples `Scenes`/`Scripts` (+ .meta) → `Samples~/SampleScenes`
+- [x] [Agent] Remove the empty `Assets/M2MqttUnity` and `Examples` folders and their .meta files
+- [x] [Agent] Add `package.json` (with "Sample scenes" sample entry)
+- [x] [Agent] Add `LICENSE.md` (UTF-8 copy of root LICENSE.txt)
+- [x] [Agent] Add `CHANGELOG.md`
+- [x] [Agent] Add package `README.md` (origin, M2Mqtt = Paho source, wrapper, install, samples tested status, per-project settings)
+- [x] [Agent] Update root `README.md` with an install section
+- [x] [Agent] Add `Assets/Samples/` to `.gitignore`
+- [x] [Agent] Document the sample editing workflow in `CONTRIBUTING.md`
+- [x] [Agent] Add `.meta` files for the new package files
+- [x] [Agent] Include Unity's `packages-lock.json` change
+- [x] [Agent] Stage, check `git status` (renames, no new .meta files), show summary
+- [x] [You] Approve commit
+- [x] [Agent] Commit
 - [ ] [You] Verification 1: open in Unity 6.3, no compile errors (sample not imported yet), package and sample shown in Package Manager
 
 ## Commit 2: Runtime assembly definition
 - [x] [Agent] Explain why the asmdef is needed
-- [ ] [You] Approve the approach
+- [x] [You] Approve the approach
 - [ ] [Agent] Add `Runtime/M2MqttUnity.asmdef` (with SSL versionDefine)
 - [ ] [Agent] Stage and show summary
 - [ ] [You] Approve commit

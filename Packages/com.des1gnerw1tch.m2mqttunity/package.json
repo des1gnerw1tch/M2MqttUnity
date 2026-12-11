@@ -1,0 +1,24 @@
+{
+  "name": "com.des1gnerw1tch.m2mqttunity",
+  "version": "1.0.0",
+  "displayName": "M2MQTT for Unity",
+  "description": "MQTT client for Unity based on the Eclipse Paho M2Mqtt .NET library, with a MonoBehaviour wrapper (M2MqttUnityClient). Forked from gpvigano/M2MqttUnity.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "author": {
+    "name": "des1gnerw1tch",
+    "url": "https://github.com/des1gnerw1tch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/des1gnerw1tch/M2MqttUnity.git"
+  },
+  "keywords": ["mqtt", "m2mqtt", "paho", "iot", "networking"],
+  "samples": [
+    {
+      "displayName": "Sample scenes",
+      "description": "UI scenes for connecting to a broker and testing publish/subscribe. Requires uGUI (com.unity.ugui).",
+      "path": "Samples~/SampleScenes"
+    }
+  ]
+}
