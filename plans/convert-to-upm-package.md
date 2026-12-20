@@ -73,7 +73,7 @@ This project still has `SSL` in its Player Settings. However, the package's scri
 ### Commit 2: Add runtime assembly definition. **Pause and explain why before implementing.**
 - **[Agent]** Explain the reasons for the asmdef. **[You]** Approve before continuing.
 - **[Agent]** Create the file and commit it:
-- Add `Runtime/M2MqttUnity.asmdef` with `"name": "M2MqttUnity"`, `"autoReferenced": true`, and `"versionDefines": [{ "name": "Unity", "expression": "2017.1", "define": "SSL" }]`.
+- Add `Runtime/M2MqttUnity.asmdef` with `"name": "M2MqttUnity"`, `"autoReferenced": true`, and `"versionDefines": [{ "name": "Unity", "expression": "6000.0", "define": "SSL" }]`.
 - The sample gets no asmdef. Once imported, it compiles into `Assembly-CSharp`, which automatically references this assembly and uGUI.
 
 ### Out of scope / unchanged

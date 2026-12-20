@@ -35,8 +35,8 @@ See [convert-to-upm-package.md](convert-to-upm-package.md) for the full plan.
 ## Commit 2: Runtime assembly definition
 - [x] [Agent] Explain why the asmdef is needed
 - [x] [You] Approve the approach
-- [ ] [Agent] Add `Runtime/M2MqttUnity.asmdef` (with SSL versionDefine)
-- [ ] [Agent] Stage and show summary
+- [x] [Agent] Add `Runtime/M2MqttUnity.asmdef` (with SSL versionDefine)
+- [x] [Agent] Stage and show summary
 - [ ] [You] Approve commit
 - [ ] [Agent] Commit
 - [ ] [You] Verification 2: compiles, `#if SSL` code active
