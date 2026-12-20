@@ -53,6 +53,22 @@ To import it, select this package in the Package Manager, open the **Samples** t
 
 The sample requires **uGUI** (`com.unity.ugui`). Most projects include it already. If yours doesn't, install it from the Package Manager before importing the sample, or you'll get compile errors.
 
+### Working on the sample scenes
+For maintainers of this package. The sample scenes are kept in `Samples~/SampleScenes`, which Unity ignores (folders ending in `~` are never imported). To edit them:
+
+1. Open the [M2MqttUnity repository](https://github.com/des1gnerw1tch/M2MqttUnity) as a project in Unity. It embeds this package in `Packages/com.des1gnerw1tch.m2mqttunity`.
+2. In **Window → Package Manager**, select **M2MQTT for Unity**, open the **Samples** tab, and click **Import** next to **Sample scenes**.
+   The files are copied to `Assets/Samples/M2MQTT for Unity/<version>/Sample scenes/`.
+   That folder is git-ignored, so edits there are not committed.
+3. Edit and test the sample there.
+4. Copy your changes back into the package, including `.meta` files, then commit them. From the repository root:
+
+   ```sh
+   rsync -a --delete "Assets/Samples/M2MQTT for Unity/<version>/Sample scenes/" Packages/com.des1gnerw1tch.m2mqttunity/Samples~/SampleScenes/
+   ```
+
+The `.meta` files (and their GUIDs) are copied in both directions, so scene references to the sample scripts stay intact.
+
 ## Project settings
 
 Some settings belong to the project and can't be shipped in a package. Set these in each project that uses this package:

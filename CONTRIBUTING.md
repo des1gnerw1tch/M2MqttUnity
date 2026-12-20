@@ -230,22 +230,6 @@ If you are going to add new scripts or implement new features please:
     (otherwise Unity Editor will import them automatically)
   * put models in the same folder only if they share materials and/or textures
 
-## Working on the sample scenes
-The package lives in `Packages/com.des1gnerw1tch.m2mqttunity`. Its sample scenes are kept in `Samples~/SampleScenes`, which Unity ignores (folders ending in `~` are never imported). To edit them:
-
-1. Open this project in Unity.
-2. In **Window → Package Manager**, select **M2MQTT for Unity**, open the **Samples** tab, and click **Import** next to **Sample scenes**.
-   The files are copied to `Assets/Samples/M2MQTT for Unity/<version>/Sample scenes/`.
-   That folder is git-ignored, so edits there are not committed.
-3. Edit and test the sample there.
-4. Copy your changes back into the package, including `.meta` files, then commit them:
-
-   ```sh
-   rsync -a --delete "Assets/Samples/M2MQTT for Unity/<version>/Sample scenes/" Packages/com.des1gnerw1tch.m2mqttunity/Samples~/SampleScenes/
-   ```
-
-The `.meta` files (and their GUIDs) are copied in both directions, so scene references to the sample scripts stay intact.
-
 ## Submitting Changes
   * Push your changes to your topic branch in your repository.
   * Submit a pull request to the repository `https://github.com/gpvigano/M2MqttUnity`.
